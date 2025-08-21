@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign Up</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container" id="signUp">
+<h1 class="form-title">Sign Up</h1>
+<form id="signUpForm">
+<div class="input-group">
+<i class="fas fa-user"></i>
+<input type="text" name="firstName" id="signUpFirstName" placeholder="First Name" required>
+<label for="signUpFirstName">First Name</label>
+</div>
+<div class="input-group">
+<i class="fas fa-user"></i>
+<input type="text" name="lastName" id="signUpLastName" placeholder="Last Name" required>
+<label for="signUpLastName">Last Name</label>
+</div>
+<div class="input-group">
+<i class="fas fa-envelope"></i>
+<input type="email" name="email" id="signUpEmail" placeholder="Email" required>
+<label for="signUpEmail">Email</label>
+</div>
+<div class="input-group">
+<i class="fas fa-lock"></i>
+<input type="password" name="password" id="signUpPassword" placeholder="Password" required>
+<label for="signUpPassword">Password</label>
+</div>
+<div class="input-group">
+<i class="fas fa-lock"></i>
+<input type="password" name="confirmPassword" id="confirmPassword" placeholder="Confirm Password" required>
+<label for="confirmPassword">Confirm Password</label>
+</div>
+<input type="submit" class="btn" value="Sign Up" name="signUp">
+</form>
+<div class="links">
+<p>Already have an account?</p>
+<a href="login.html" class="btn-link">Sign In</a>
+</div>
+</div>
+<script>
+const signUpForm = document.getElementById('signUpForm');
+if (signUpForm) {
+  signUpForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const firstName = document.getElementById('signUpFirstName').value;
+    const lastName = document.getElementById('signUpLastName').value;
+    const email = document.getElementById('signUpEmail').value;
+    const password = document.getElementById('signUpPassword').value;
+    const confirmPassword = document.getElementById('confirmPassword').value;
+    
+    if (password !== confirmPassword) {
+      alert('Passwords do not match');
+      return;
+    }
+    
+    try {
+      const response = await fetch('/api/auth/register', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({ firstName, lastName, email, password })
+      });
+      
+      const data = await response.json();
+      if (response.ok) {
+        alert('Registration successful! Please sign in.');
+        window.location.href = '/login.html';
+      } else {
+        alert(data.message || 'Registration failed');
+      }
+    } catch (error) {
+      console.error('Registration error:', error);
+      alert('An error occurred during registration. Please try again.');
+    }
+  });
+} else {
+  console.error('Sign up form element not found');
+}
+</script>
+</body>
+</html>

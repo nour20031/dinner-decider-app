@@ -1,0 +1,378 @@
+/* ===== CUSTOM ICON FONT ===== */
+/* Defines custom icon font for grocery list icons instead of relying on external libraries */
+@font-face {
+  font-family: 'grocery-icons';
+  src: url('grocery-icons.woff2') format('woff2'); /* Icon font file */
+}
+
+/* Icon definitions for various UI elements */
+.icon-check, .icon-check-sm, .icon-save, .icon-print, 
+.icon-trash, .icon-sort, .icon-bulb {
+  font-family: 'grocery-icons';
+  margin-right: 8px;
+}
+
+.icon-check:before { content: '✓'; }
+.icon-check-sm:before { content: '✓'; }
+.icon-save:before { content: '💾'; }
+.icon-print:before { content: '🖨'; }
+.icon-trash:before { content: '🗑'; }
+.icon-sort:before { content: '⇵'; }
+.icon-bulb:before { content: '💡'; }
+
+/* ===== PAGE STRUCTURE ===== */
+/* Main page container with background image */
+.grocery-page {
+  background: url('assets/groccary-background-image.png') fixed;
+  background-size: cover;
+  padding-top: 40px;
+  min-height: 100vh;
+}
+
+/* ===== HERO SECTION ===== */
+/* Top banner introducing the grocery list feature */
+.grocery-hero {
+  background-color: var(--primary-color);
+  color: #ffffff;
+  padding: 3rem 5%;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* ===== BENEFITS SECTION ===== */
+/* Section highlighting app advantages */
+.benefits-section {
+  padding: 2rem 5%;
+  background-color: rgba(245, 247, 250, 0.85); /* Semi-transparent background */
+}
+
+.benefits-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.benefits-text h2 {
+  color: var(--primary-color);
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.benefits-list {
+  list-style: none;
+  padding: 0;
+}
+
+.benefits-list li {
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+}
+
+.benefits-list .icon-check {
+  color: var(--primary-color);
+}
+
+/* ===== MAIN GROCERY CONTAINER ===== */
+/* Flex container for shopping list and management panels */
+.grocery-container {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===== SHOPPING LIST SECTION ===== */
+/* Left panel - Main grocery list creation area */
+.shopping-list {
+  flex: 2;
+  background: rgba(255, 255, 255, 0.9); /* Semi-transparent white */
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.shopping-list h2 {
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid var(--accent-color);
+  padding-bottom: 0.5rem;
+}
+
+/* Add item form - Input controls for new items */
+.add-item {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.add-item input {
+  flex: 1;
+  padding: 0.8rem;
+  border: 2px solid var(--accent-color);
+  border-radius: 5px;
+}
+
+.add-item button {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.add-item button:hover {
+  background-color: #3a5234;
+  transform: translateY(-2px);
+}
+
+/* Grocery item styling - Individual list items */
+.grocery-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem;
+  margin-bottom: 0.5rem;
+  border-radius: 5px;
+  background-color: rgba(249, 249, 249, 0.8);
+  transition: all 0.3s ease;
+}
+
+.grocery-item:hover { background-color: #f0f0f0; }
+.grocery-item.checked {
+  background-color: #e8f5e9;
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.grocery-item label {
+  flex: 1;
+  margin-left: 0.5rem;
+}
+
+/* Remove button styling */
+.remove-btn {
+  background: none;
+  border: none;
+  color: #e53935;
+  cursor: pointer;
+  font-size: 1.2rem;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  transition: background-color 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.remove-btn:hover { background-color: rgba(229, 57, 53, 0.1); }
+
+/* ===== LIST MANAGEMENT SECTION ===== */
+/* Right panel - Tools for managing shopping lists */
+.list-management {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.list-management h2 {
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid var(--accent-color);
+  padding-bottom: 0.5rem;
+}
+
+/* Action buttons styling */
+.list-management button {
+  display: flex;
+  width: 100%;
+  background-color: var(--primary-color);
+  color: white;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 5px;
+  margin-bottom: 1rem;
+  cursor: pointer;
+  font-weight: bold;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+
+.list-management button:hover {
+  background-color: #3a5234;
+  transform: translateY(-2px);
+}
+
+/* ===== SAVED LISTS SECTION ===== */
+/* Display of previously saved shopping lists */
+.saved-lists-section {
+  margin-top: 2rem;
+  border-top: 1px solid #eee;
+  padding-top: 1.5rem;
+}
+
+.saved-lists-section h3 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+#savedLists { padding: 0; list-style: none; }
+
+/* Individual saved list item styling */
+.saved-list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.7rem;
+  margin-bottom: 0.5rem;
+  background-color: #f5f5f5;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.saved-list-item:hover { background-color: #e0e0e0; }
+.saved-list-item .list-name { flex: 1; }
+.saved-list-item .list-actions { display: flex; gap: 5px; }
+
+.saved-list-item button {
+  width: auto;
+  padding: 0.4rem;
+  margin: 0;
+  font-size: 0.8rem;
+}
+
+/* ===== SHOPPING TIPS SECTION ===== */
+/* Educational content on smart shopping */
+.shopping-tips {
+  background-color: rgba(245, 247, 250, 0.85);
+  padding: 3rem 5%;
+  margin-top: 2rem;
+}
+
+.tips-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.tips-container h2 {
+  color: var(--primary-color);
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.tips-content {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+/* Individual tip card styling */
+.tips-card {
+  flex: 1;
+  min-width: 280px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.tips-card h3 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+}
+
+.tips-card ul { list-style: none; padding: 0; }
+
+.tips-card li {
+  margin-bottom: 0.7rem;
+  display: flex;
+  align-items: center;
+}
+
+.tips-card .icon-check-sm { color: var(--primary-color); }
+
+/* ===== MODAL STYLES ===== */
+/* Popup dialog for saving lists */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  width: 90%;
+  max-width: 500px;
+  position: relative;
+}
+
+.close-modal {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.save-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 1.5rem;
+}
+
+.save-form input {
+  flex: 1;
+  padding: 0.8rem;
+  border: 2px solid var(--accent-color);
+  border-radius: 5px;
+}
+
+/* ===== RESPONSIVE STYLES ===== */
+/* Adjustments for different screen sizes */
+@media (max-width: 900px) {
+  /* Stack the list and management sections vertically on smaller screens */
+  .grocery-container { flex-direction: column; }
+  .tips-content { flex-direction: column; }
+}
+
+@media (max-width: 600px) {
+  /* Further adjustments for mobile screens */
+  .add-item { flex-direction: column; }
+  .add-item input, .add-item button { width: 100%; }
+}

@@ -1,0 +1,225 @@
+/* Insights Page Styles */
+
+/* ------------------------------------------------------
+   1. Hero Section
+   ------------------------------------------------------ */
+   .insights-hero {
+    background: url('assets/n&p.jpg') no-repeat center center/cover;
+    height: 70vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .insights-hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5); /* Dark overlay for better text visibility */
+  }
+  
+  .insights-hero .hero-content {
+    color: #fff;
+    text-align: center;
+    z-index: 1; /* Ensures content is above the overlay */
+  }
+  
+  .insights-hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+  }
+  
+  .insights-hero p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+  }
+  
+  .cta-button {
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 0.8rem 2rem;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+  }
+  
+  .cta-button:hover {
+    background-color: #3a5234;
+  }
+  
+  /* ------------------------------------------------------
+     2. Insights Section & Cards
+     ------------------------------------------------------ */
+  .insights-section {
+    padding: 60px 5%;
+    background: #f8f8f8;
+    text-align: center;
+  }
+  
+  .insights-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #3a5234;
+  }
+  
+  /* Insights Grid Layout */
+  .insights-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 2rem;
+    justify-items: center;
+  }
+  
+  /* Insight Card Styling */
+  .insight-card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .insight-card img {
+    width: 100%;
+    border-radius: 12px;
+    height: 180px;
+    object-fit: cover;
+    margin-bottom: 1rem;
+  }
+  
+  .insight-card h3 {
+    font-size: 1.6rem;
+    color: var(--primary-color);
+    margin-bottom: 0.8rem;
+  }
+  
+  .insight-card p {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 0.8rem;
+  }
+  
+  .insight-card ul {
+    text-align: left;
+    padding-left: 1rem;
+    font-size: 1em;
+    color: #444;
+    margin-bottom: 1rem;
+  }
+  
+  /* Read More Button */
+  .read-more {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 1.1em;
+  }
+  
+  .read-more:hover {
+    background-color: #3a5234;
+  }
+  
+  /* ------------------------------------------------------
+     3. Testimonials Section
+     ------------------------------------------------------ */
+  .testimonials-section {
+    background-color: #f5f7f2;
+    padding: 4rem 5%;
+    text-align: center;
+    border-radius: 10px;
+  }
+  
+  .testimonials-section h2 {
+    color: var(--primary-color);
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .testimonials-section > p {
+    color: var(--text-color);
+    margin-bottom: 2.5rem;
+    font-size: 1.2rem;
+  }
+  
+  /* Testimonials Grid Layout */
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+  }
+  
+  /* Testimonial Card Styling */
+  .testimonial-card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    transition: transform 0.3s ease;
+  }
+  
+  .testimonial-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  /* Testimonial Header */
+  .testimonial-info h3 {
+    margin: 0;
+    font-size: 1.3rem;
+    color: var(--primary-color);
+  }
+  
+  /* Testimonial Text */
+  .testimonial-text {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #444;
+    margin-bottom: 1.2rem;
+    font-style: italic;
+  }
+  
+  /* Testimonial Highlight Box */
+  .testimonial-highlight {
+    background-color: rgba(58, 82, 52, 0.1);
+    padding: 0.8rem;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    color: var(--primary-color);
+  }
+    
+  /* ------------------------------------------------------
+     4. Responsive Design
+     ------------------------------------------------------ */
+  @media (max-width: 768px) {
+    /* Hero Section Responsive */
+    .insights-hero h1 {
+      font-size: 2.5rem;
+    }
+  
+    .insights-hero p {
+      font-size: 1.2rem;
+    }
+    
+    /* Insights Grid Responsive */
+    .insights-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    /* Testimonials Responsive */
+    .testimonials-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .testimonial-card {
+      max-width: 500px;
+      margin: 0 auto;
+    }
+  }

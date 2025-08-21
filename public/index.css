@@ -1,0 +1,565 @@
+/* ===========================================
+   HERO SECTION
+   =========================================== */
+   .hero {
+    width: 100%;
+    background: url('assets/home-background.jpg') center/cover no-repeat;
+    padding: 120px 10%;
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    justify-content: flex-start;
+    text-align: left;
+    position: relative;
+  }
+  
+  /* Dark overlay for better text readability */
+  .hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); 
+  }
+  
+  /* Hero content container */
+  .hero div {
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+  }
+  
+  /* Hero main heading */
+  .hero h1 {
+    color: #fff;
+    font-size: 1.5em;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  
+  /* Hero highlighted subheading */
+  .hero h1 span {
+    display: block;
+    color: #dedeff;
+    font-size: 2.5em;
+    font-weight: 800;
+    margin-top: 5px;
+  }
+  
+  /* Section headings within hero */
+  .hero h2 {
+    color: #dedeff;
+    font-size: 1.5em;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top: 20px;
+  }
+  
+  .hero h3 {
+    color: #dedeff;
+    font-size: 1.4em;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top: 20px;
+  }
+  
+  /* Paragraph styling within hero */
+  .hero p {
+    color: #fff;
+    font-size: 1.1em;
+    font-weight: 500;
+    line-height: 1.8;
+    max-width: 600px;
+    text-align: left;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.7);
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin: 15px 0;
+    display: block;
+  }
+  
+  /* Call-to-action button */
+  .cta-button {
+    background-color: #4CAF50;
+    color: white;
+    font-size: 1.8em;
+    font-weight: 700;
+    padding: 30px 50px;
+    border-radius: 25px;
+    margin-top: 30px;
+    transition: background-color 0.4s ease-in-out, transform 0.2s ease-in-out;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .cta-button:hover {
+    background-color: #367c39;
+    transform: scale(1.1);
+  }
+  
+  /* ===========================================
+     STATS SECTION
+     =========================================== */
+  .stats {
+    background-color: var(--primary-color);
+    color: var(--light-text);
+    padding: 4rem 5%;
+  }
+  
+  .stat-container {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+  }
+  
+  .stat-item h3 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  /* ===========================================
+     FEATURES SECTION
+     =========================================== */
+  .features {
+    padding: 80px 5%;
+    background-color: #f8f9fa;
+    text-align: center;
+  }
+  
+  .features h2 {
+    font-size: 2.5em;
+    font-weight: 700;
+    color: #3e5622;
+    margin-bottom: 40px;
+  }
+  
+  /* Feature cards container */
+  .feature-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    align-items: stretch;
+  }
+  
+  /* Individual feature card */
+  .feature-card {
+    background: white;
+    padding: 40px;
+    width: 350px;
+    text-align: center;
+    border-radius: 15px;
+    border: 1px solid #ddd;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 380px;
+  }
+  
+  .feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.2);
+    border-color: #4CAF50;
+  }
+  
+  /* Feature card icons */
+  .feature-card i {
+    font-size: 55px;
+    color: #4CAF50;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  /* Feature card headings */
+  .feature-card h3 {
+    font-size: 1.9em;
+    font-weight: 700;
+    color: #3e5622;
+    margin-bottom: 15px;
+  }
+  
+  /* Feature card text */
+  .feature-card p {
+    font-size: 1.2em;
+    font-weight: 100;
+    color: #444;
+    line-height: 1.6;
+    max-width: 90%;
+    margin: 0 auto;
+  }
+  
+  /* Feature card buttons */
+  .feature-btn {
+    display: inline-block;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 1.2em;
+    font-weight: 700;
+    padding: 14px 22px;
+    margin-top: auto;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background-color 0.3s ease-in-out, transform 0.2s ease-in-out;
+  }
+  
+  .feature-btn:hover {
+    background-color: #367c39;
+    transform: scale(1.08);
+  }
+  
+  /* ===========================================
+     FEATURED RECIPES SECTION
+     =========================================== */
+  .featured-recipes {
+    padding: 80px 5%;
+    background-color: #fff;
+    text-align: center;
+  }
+  
+  .featured-recipes h2 {
+    font-size: 2.5em;
+    font-weight: 700;
+    color: #3e5622;
+    margin-bottom: 40px;
+  }
+  
+  /* Recipe cards layout */
+  .recipe-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+  
+  /* Individual recipe card */
+  .recipe-card {
+    background: white;
+    padding: 20px;
+    width: 320px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  .recipe-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+  
+  /* Recipe title */
+  .recipe-card h3 {
+    font-size: 1.8em;
+    font-weight: 600;
+    color: #3e5622;
+    margin-top: 15px;
+  }
+  
+  /* Recipe description */
+  .recipe-card p {
+    font-size: 1.2em;
+    font-weight: 500;
+    color: #555;
+    line-height: 1.6;
+    padding: 10px;
+  }
+  
+  /* Recipe buttons */
+  .recipe-btn {
+    display: inline-block;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 1.2em;
+    font-weight: 700;
+    padding: 14px 22px;
+    margin-top: 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background-color 0.3s ease-in-out, transform 0.2s ease-in-out;
+  }
+  
+  /* Hover effects */
+  .recipe-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.2);
+  }
+  
+  .recipe-btn:hover {
+    background-color: #367c39;
+    transform: scale(1.05);
+  }
+  
+  /* Mood recipe titles */
+  .mood-title {
+    font-size: 1.8em;
+    color: #3e5622;
+    margin: 30px 0 20px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .mood-title i {
+    margin-left: 10px;
+    font-size: 1.2em;
+  }
+  
+  /* ===========================================
+     RECIPE MODAL
+     =========================================== */
+  .modal {
+    display: none;
+    position: fixed;
+    z-index: 1001;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.7);
+  }
+  
+  .modal-content {
+    background-color: #fefefe;
+    margin: 5% auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    width: 80%;
+    max-width: 800px;
+    position: relative;
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+  
+  .close-modal {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    position: absolute;
+    right: 25px;
+    top: 15px;
+  }
+  
+  .close-modal:hover,
+  .close-modal:focus {
+    color: #000;
+    text-decoration: none;
+  }
+  
+  /* Recipe details */
+  .recipe-details {
+    padding: 20px 0;
+  }
+  
+  .recipe-details h3 {
+    color: #3e5622;
+    font-size: 2.2em;
+    margin-bottom: 15px;
+  }
+  
+  .recipe-info {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+  }
+  
+  .recipe-info-item {
+    margin-right: 20px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .recipe-info-item i {
+    color: #4CAF50;
+    margin-right: 5px;
+  }
+  
+  .recipe-mood {
+    padding: 15px;
+    background-color: #f0f7e9;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border-left: 5px solid #4CAF50;
+  }
+  
+  .recipe-ingredients,
+  .recipe-instructions {
+    margin-bottom: 30px;
+  }
+  
+  .recipe-ingredients h4,
+  .recipe-instructions h4 {
+    color: #3e5622;
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #4CAF50;
+  }
+  
+  .recipe-ingredients ul {
+    list-style-type: disc;
+    padding-left: 25px;
+  }
+  
+  .recipe-ingredients li {
+    margin-bottom: 8px;
+    font-size: 1.1em;
+  }
+  
+  .recipe-instructions ol {
+    padding-left: 25px;
+  }
+  
+  .recipe-instructions li {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+  }
+  
+  /* Recipe image in modal */
+  .recipe-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+  
+  /* ===========================================
+     USER REVIEWS SECTION
+     =========================================== */
+  .user-reviews {
+    padding: 80px 5%;
+    background-color: #f8f9fa;
+    text-align: center;
+    position: relative;
+  }
+  
+  /* Review cards layout */
+  .review-cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    height: 300px;
+  }
+  
+  /* Individual review card */
+  .review-card {
+    background: white;
+    padding: 25px;
+    width: 350px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out, opacity 1s ease-in-out;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+  }
+  
+  /* When a review becomes active */
+  .review-card.active {
+    display: flex;
+    opacity: 1;
+  }
+  
+  /* User name */
+  .review-card h3 {
+    font-size: 1.4em;
+    font-weight: 600;
+    color: #3e5622;
+    margin-bottom: 5px;
+  }
+  
+  /* Review text */
+  .review-card p {
+    font-size: 1.1em;
+    color: #555;
+    line-height: 1.6;
+    padding: 10px;
+  }
+  
+  /* Star rating */
+  .stars {
+    color: gold;
+    font-size: 1.4em;
+    margin-bottom: 10px;
+  }
+  
+  /* Navigation buttons */
+  .review-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    font-size: 24px;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: background 0.3s ease-in-out, transform 0.2s ease-in-out;
+  }
+  
+  /* Button hover effect */
+  .review-btn:hover {
+    background: rgba(0, 0, 0, 0.8);
+    transform: scale(1.1);
+  }
+  
+  /* Position buttons */
+  .prev-btn {
+    left: 20px;
+  }
+  
+  .next-btn {
+    right: 20px;
+  }
+  
+  /* Fade-in animation */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  .fade-in {
+    animation: fadeIn 1.5s ease-in-out;
+  }
+  
+  /* ===========================================
+     RESPONSIVE ADJUSTMENTS FOR RECIPE MODAL
+     =========================================== */
+  @media (max-width: 768px) {
+    .modal-content {
+      width: 95%;
+      padding: 20px;
+    }
+    
+    .recipe-image {
+      height: 200px;
+    }
+  }

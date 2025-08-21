@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dinner Decider - Smart Meal Planning</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="stylesheet" href="index.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+</head>
+<body>
+   <!-- Header -->
+<header class="navbar">
+    <div class="logo">
+        <img src="assets/logo.svg" alt="Dinner Decider Logo" class="logo-img">
+        <span class="logo-text">Dinner Decider</span>
+    </div>
+    <nav>
+        <ul class="nav-links">
+            <li><a href="ingredients.html">Ingredients Input</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="grocery.html">Grocery List</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+</header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div>
+            <h1>Not sure what to cook?<br><span>Let us decide for you!</span> </h1>
+            <p>Welcome to <strong>Dinner Decider</strong>, your personal meal assistant!  
+                Say goodbye to the stress of meal planning and let us help you find the perfect recipe in seconds.
+            </p>
+            <h2>Enter Your Ingredients</h2>
+            <p>
+                Just type in what’s in your fridge, and we’ll find recipes that match.  
+            </p>
+            <h2>Reduce Food Waste</h2>
+            <p>
+             Use what you already have and save money on groceries.  
+            </p>
+            <h2>Mood-Based Suggestions</h2>
+            <p>
+             Feeling happy, tired, or need comfort food? Get meal ideas that suit your mood!  
+            </p>
+            <h2>Easy & Quick Meals</h2>
+            <p>
+             No more endless searching – get instant recipe recommendations in just a few clicks!  
+            </p>
+            
+        
+            <h3>
+                Dinner Decider makes meal planning simple, efficient, and fun!  
+                Start now and discover delicious meals tailored just for you.  
+            </h3>
+            <button class="cta-button" onclick="location.href='ingredients.html'">Get Started</button>
+        </div>
+        
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stat-container">
+            <div class="stat-item">
+                <h3>30%</h3>
+                <p>Less Food Waste</p>
+            </div>
+            <div class="stat-item">
+                <h3>1000+</h3>
+                <p>Recipe Options</p>
+            </div>
+            <div class="stat-item">
+                <h3>85%</h3>
+                <p>User Satisfaction</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+<section class="features">
+    <h2>Why Choose Dinner Decider?</h2>
+
+    <div class="feature-cards">
+        <!-- Mood-Based Suggestions -->
+        <div class="feature-card">
+            <i class="fas fa-smile-beam"></i> <!-- Font Awesome Icon -->
+            <h3>Mood-Based Suggestions</h3>
+            <p>Get recipes that match your mood, whether you're feeling happy, tired, or craving comfort food.</p>
+            <a href="ingredients.html" class="feature-btn">Try Now</a>
+        </div>
+
+        <!-- Reduce Food Waste -->
+        <div class="feature-card">
+            <i class="fas fa-leaf"></i> <!-- Font Awesome Icon -->
+            <h3>Reduce Food Waste</h3>
+            <p>Create smart shopping lists, track quantities, and buy only what you need with our grocery list tool. Save time, money, and reduce waste!</p>
+            <a href="grocery.html" class="feature-btn">Plan Your Shopping</a>
+        </div>
+
+        <!-- Nutritional Balance -->
+        <div class="feature-card">
+            <i class="fas fa-apple-alt"></i> <!-- Font Awesome Icon -->
+            <h3>Nutritional Balance</h3>
+            <p>Make healthier choices with personalized meal recommendations based on nutrition insights.</p>
+            <a href="insights.html" class="feature-btn">Learn More</a>
+        </div>
+    </div>
+</section>
+<!-- Featured Recipes Section -->
+<section class="featured-recipes">
+    <h2>Our Top Picks for You</h2>
+    
+    <!-- Happy Mood Recipes -->
+    <h3 class="mood-title">Sunshine Recipes <i class="fas fa-smile"></i></h3>
+    <div class="recipe-cards happy-mood"></div>
+    
+    <!-- Sad Mood Recipes -->
+    <h3 class="mood-title">Comfort Food <i class="fas fa-heart"></i></h3>
+    <div class="recipe-cards sad-mood"></div>
+    
+    <!-- Recipe Modal -->
+    <div id="recipe-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modal-content"></div>
+        </div>
+    </div>
+</section>
+
+    <!-- User Reviews Section -->
+<section class="user-reviews">
+    <h2>What Our Users Say</h2>
+
+    <div class="review-cards">
+        <!-- JavaScript will generate reviews dynamically here -->
+    </div>
+</section>
+
+<!-- Call-to-Action Section -->
+<section class="cta">
+    <h2>Start Planning Your Meals Today!</h2>
+    <p>Get personalized recipes, reduce food waste, and enjoy hassle-free meal planning.</p>
+    <button class="cta-button" onclick="location.href='login.html'">Join Now</button>
+</section>
+
+   <!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>About Us</h4>
+            <p>Dinner Decider empowers you to create delicious meals from what's already in your kitchen, reducing food waste while simplifying your meal planning experience.</p>
+        </div>
+        <div class="footer-section">
+            <h4>Contact</h4>
+            <p>Email: support@dinnerdecider.com</p>
+            <p>Phone: +20 xxxxxxxxxx</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 Dinner Decider Assistant. All rights reserved.</p>
+    </div>
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>

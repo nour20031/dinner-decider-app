@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Output - Dinner Decider</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="stylesheet" href="recipes.css">
+
+</head>
+<body>
+    <!-- Header -->
+    <header class="navbar">
+        <div class="logo">
+            <img src="assets/logo.svg" alt="Dinner Decider Logo" class="logo-img">
+            <span>Dinner Decider</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="ingredients.html">Ingredients Input</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="grocery.html">Grocery List</a></li>
+        </ul>
+    </header>
+
+    <main class="recipes-page">
+      <!-- Filter Section -->
+<section class="filter-section">
+    <h2>Filter Recipes</h2>
+    <label for="cookingTime">Cooking Time (mins)</label>
+    <input type="range" id="cookingTime" name="cookingTime" min="10" max="60" value="60">
+    
+    <label for="difficulty">Difficulty Level</label>
+    <select id="difficulty">
+        <option value="all">All</option>
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+    </select>
+
+    <label for="diet">Dietary Restrictions</label>
+    <select id="diet">
+        <option value="none">No Restriction</option>
+        <option value="vegetarian">Vegetarian</option>
+        <option value="vegan">Vegan</option>
+        <option value="gluten-free">Gluten-Free</option>
+    </select>
+
+    <label for="sort">Sort By</label>
+    <select id="sort">
+        <option value="popularity">Popularity</option>
+        <option value="rating">Rating</option>
+        <option value="newest">Newest</option>
+    </select>
+
+    <button id="applyFilters">Apply Filters</button>
+</section>
+
+<!-- Recipe Display Section -->
+<section class="recipe-cards">
+    <!-- Recipes will be generated dynamically here -->
+</section>
+
+    </main>
+
+     <!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>About Us</h4>
+            <p>Dinner Decider empowers you to create delicious meals from what's already in your kitchen, reducing food waste while simplifying your meal planning experience.</p>
+        </div>
+        <div class="footer-section">
+            <h4>Contact</h4>
+            <p>Email: support@dinnerdecider.com</p>
+            <p>Phone: +20 xxxxxxxxxx</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 Dinner Decider Assistant. All rights reserved.</p>
+    </div>
+</footer>
+
+    <script src="recipes.js"></script>
+</body>
+</html>

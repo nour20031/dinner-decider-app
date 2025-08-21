@@ -1,0 +1,220 @@
+/* ===========================================
+   GLOBAL VARIABLES AND RESET
+   =========================================== */
+   :root {
+    --primary-color: #4a6741;
+    --secondary-color: #f8f9fa;
+    --accent-color: #8b9d83;
+    --text-color: #333;
+    --light-text: #fff;
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+  }
+  
+  body {
+    line-height: 1.6;
+    color: var(--text-color);
+  }
+  
+  /* ===========================================
+     NAVIGATION BAR
+     =========================================== */
+  .navbar {
+    background-color: var(--primary-color);
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    transition: background 0.3s ease-in-out;
+  }
+  
+  /* Logo Styling */
+  .logo {
+    display: flex;
+    align-items: center;
+    color: var(--light-text);
+    font-size: 1.5em;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .logo-img {
+    height: 50px;
+    margin-right: 10px;
+  }
+  
+  /* Navigation Links */
+  .nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+  }
+  
+  .nav-links a {
+    color: var(--light-text);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1em;
+    transition: color 0.3s ease-in-out, transform 0.2s ease-in-out;
+  }
+  
+  .nav-links a:hover {
+    color: #ffc107;
+    transform: scale(1.1);
+  }
+  
+  /* Navbar Toggle Button for Mobile */
+  .nav-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--light-text);
+    font-size: 1.8em;
+    cursor: pointer;
+  }
+  
+  /* Sticky Navbar Effect */
+  .navbar.scrolled {
+    background-color: rgba(74, 103, 65, 0.9);
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* ===========================================
+     FOOTER
+     =========================================== */
+  footer {
+    background-color: var(--primary-color);
+    color: var(--light-text);
+    padding: 3rem 5% 1rem;
+  }
+  
+  .footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+  }
+  
+  .footer-section h4 {
+    margin-bottom: 1rem;
+    font-size: 1.3em;
+    font-weight: 700;
+  }
+  
+  .footer-section p {
+    font-size: 1.1em;
+    color: #ddd;
+    line-height: 1.8;
+  }
+  
+  /* Footer Bottom */
+  .footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid var(--accent-color);
+  }
+  
+  /* ===========================================
+     CALL-TO-ACTION SECTION
+     =========================================== */
+  .cta {
+    background-color: var(--primary-color);
+    color: var(--light-text);
+    text-align: center;
+    padding: 60px 5%;
+    border-radius: 10px;
+    margin: 50px auto;
+    max-width: 800px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  .cta h2 {
+    font-size: 2.2em;
+    margin-bottom: 15px;
+  }
+  
+  .cta p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+  }
+  
+  .cta-button {
+    background-color: #ffc107;
+    color: #333;
+    font-size: 1.3em;
+    font-weight: 700;
+    padding: 14px 28px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out, transform 0.2s ease-in-out;
+  }
+  
+  .cta-button:hover {
+    background-color: #ff9800;
+    transform: scale(1.05);
+  }
+  
+  /* ===========================================
+     RESPONSIVE DESIGN
+     =========================================== */
+  @media (max-width: 768px) {
+    /* Navbar responsive adjustments */
+    .navbar {
+      flex-direction: column;
+      padding: 1rem;
+    }
+    
+    .nav-links {
+      margin-top: 1rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    
+    .nav-links {
+      display: none;
+      flex-direction: column;
+      position: absolute;
+      top: 60px;
+      right: 0;
+      background: var(--primary-color);
+      width: 100%;
+      text-align: center;
+      padding: 10px 0;
+    }
+  
+    .nav-links.active {
+      display: flex;
+    }
+  
+    .nav-toggle {
+      display: block;
+    }
+    
+    /* Hero section responsive adjustments */
+    .hero {
+      flex-direction: column;
+      text-align: center;
+      padding-top: 12rem;
+    }
+    
+    .hero-content {
+      padding-right: 0;
+      margin-bottom: 2rem;
+    }
+    
+    /* Stats section responsive adjustments */
+    .stat-container {
+      flex-direction: column;
+      gap: 2rem;
+    }
+  }

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery Shopping - Dinner Decider</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="stylesheet" href="grocery.css">
+    <!-- Custom icon font is imported in CSS -->
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="logo">
+            <img src="assets/logo.svg" alt="Dinner Decider Logo" class="logo-img">
+            <span>Dinner Decider</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="ingredients.html">Ingredients Input</a></li>
+            <li><a href="insights.html">Insights</a></li>
+        </ul>
+    </header>
+
+    <main class="grocery-page">
+        <!-- Hero Section - Introduction to the grocery list feature -->
+        <section class="grocery-hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Your Smart Grocery Shopping List</h1>
+                    <p>Plan your shopping, save money, and reduce food waste with our intelligent shopping assistant.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section - Why use our shopping list -->
+        <section class="benefits-section">
+            <div class="benefits-container">
+                <div class="benefits-text">
+                    <h2>Why Use Our Shopping List?</h2>
+                    <ul class="benefits-list">
+                        <li><span class="icon-check"></span> Stay organized and never forget essential items</li>
+                        <li><span class="icon-check"></span> Save time by planning your shopping in advance</li>
+                        <li><span class="icon-check"></span> Reduce food waste by buying only what you need</li>
+                        <li><span class="icon-check"></span> Keep track of quantities accurately</li>
+                        <li><span class="icon-check"></span> Save money by avoiding impulse purchases</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Grocery List Interface -->
+        <div class="grocery-container">
+            <!-- Left column: Shopping List Creation and Display -->
+            <div class="shopping-list">
+                <h2>Shopping List</h2>
+                <!-- Input form for adding new items -->
+                <div class="add-item">
+                    <input type="text" id="itemInput" placeholder="Add item...">
+                    <input type="number" id="quantityInput" placeholder="Quantity..." min="1">
+                    <button id="addItemBtn">Add</button>
+                </div>
+                <!-- Dynamic list of grocery items -->
+                <ul id="groceryList">
+                    <!-- List items will be added here dynamically -->
+                </ul>
+            </div>
+
+            <!-- Right column: List Management Tools -->
+            <div class="list-management">
+                <h2>Manage Your List</h2>
+                <!-- List action buttons -->
+                <button id="saveList"><span class="icon-save"></span> Save List</button>
+                <button id="printList"><span class="icon-print"></span> Print List</button>
+                <button id="clearList"><span class="icon-trash"></span> Clear List</button>
+
+                <!-- Saved Lists Display -->
+                <div class="saved-lists-section">
+                    <h3>Saved Lists</h3>
+                    <ul id="savedLists">
+                        <!-- Saved lists will appear here dynamically -->
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Shopping Tips Section - Educational content -->
+        <section class="shopping-tips">
+            <div class="tips-container">
+                <h2>Smart Shopping Tips</h2>
+                
+                <div class="tips-content">
+                    <div class="tips-card">
+                        <h3><span class="icon-sort"></span> Shopping Order:</h3>
+                        <p>Start with non-perishables, then move to fresh produce, dairy, and frozen items last to maintain food quality.</p>
+                    </div>
+                    
+                    <div class="tips-card">
+                        <h3><span class="icon-bulb"></span> Key Tips:</h3>
+                        <ul>
+                            <li><span class="icon-check-sm"></span> Always check your pantry before shopping</li>
+                            <li><span class="icon-check-sm"></span> Compare unit prices for better deals</li>
+                            <li><span class="icon-check-sm"></span> Check expiration dates</li>
+                            <li><span class="icon-check-sm"></span> Keep cold items together</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <p>Dinner Decider empowers you to create delicious meals from what's already in your kitchen, reducing food waste while simplifying your meal planning experience.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: support@dinnerdecider.com</p>
+                <p>Phone: +20 xxxxxxxxxx</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Dinner Decider Assistant. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Save List Modal - Pop-up for naming and saving lists -->
+    <div id="saveListModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Save Your List</h2>
+            <div class="save-form">
+                <input type="text" id="listNameInput" placeholder="Enter a name for your list...">
+                <button id="confirmSaveBtn">Save</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript file -->
+    <script src="grocery.js"></script>
+</body>
+</html>

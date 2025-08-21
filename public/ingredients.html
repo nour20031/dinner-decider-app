@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Ingredients - Dinner Decider</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="stylesheet" href="ingredients.css">
+
+</head>
+<body>
+    <!-- Header -->
+    <header class="navbar">
+        <div class="logo">
+            <img src="assets/logo.svg" alt="Dinner Decider Logo" class="logo-img">
+            <span>Dinner Decider</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="insights.html">Nutritional Insights</a></li>
+            <li><a href="grocery.html">Grocery List</a></li>
+        </ul>
+    </header>
+
+    <main class="ingredients-page">
+        <section class="ingredients-hero">
+            <h1>What's in Your Kitchen?</h1>
+            <p>Let's find the perfect recipe based on your ingredients and mood</p>
+        </section>
+
+        <div class="ingredients-container">
+            <!-- Left Column -->
+            <div class="search-section">
+               <!-- Ingredient Search Box -->
+<div class="search-box">
+    <input type="text" id="ingredientSearch" placeholder="Search ingredients...">
+    <button id="addIngredient">Add</button>
+</div>
+
+<!-- Auto-Suggestions Dropdown -->
+<div id="suggestions" class="suggestions-box"></div>
+
+               <!-- Ingredient Categories -->
+<!-- Ingredient Categories -->
+<div class="category-grid">
+    <div class="category-card" data-category="vegetables">
+        <span>Vegetables</span>
+        <div class="category-ingredients"></div>
+    </div>
+    <div class="category-card" data-category="proteins">
+        <span>Proteins</span>
+        <div class="category-ingredients"></div>
+    </div>
+    <div class="category-card" data-category="dairy">
+        <span>Dairy</span>
+        <div class="category-ingredients"></div>
+    </div>
+    <div class="category-card" data-category="grains">
+        <span>Grains</span>
+        <div class="category-ingredients"></div>
+    </div>
+    <div class="category-card" data-category="herbs">
+        <span>Herbs</span>
+        <div class="category-ingredients"></div>
+    </div>
+    <div class="category-card" data-category="fruits">
+        <span>Fruits</span>
+        <div class="category-ingredients"></div>
+    </div>
+</div>
+
+
+        </div>
+<!-- Custom Popup Alert -->
+<div id="popup-alert" class="popup-alert">
+    <p id="popup-message"></p>
+</div>
+
+            <!-- Right Column -->
+            <div class="selection-section">
+                <div class="selected-ingredients">
+                    <h2>Your Selected Ingredients</h2>
+                    <div id="ingredientsList" class="ingredients-list">
+                        <!-- Ingredients will be added here dynamically -->
+                    </div>
+                </div>
+
+                <div class="mood-selector">
+                    <h2>How are you feeling today?</h2>
+                    <div class="mood-options">
+                        <div class="mood-card" data-mood="energetic">
+                            <img src="assets/face-smile-solid.svg" alt="happy">
+                            <span>happy</span>
+                        </div>
+                        <div class="mood-card" data-mood="sad">
+                            <img src="assets/face-frown-solid.svg" alt="sad">
+                            <span>sad</span>
+                        </div>
+                        <div class="mood-card" data-mood="nautral">
+                            <img src="assets/face-meh-solid.svg" alt="nautral">
+                            <span>nautral</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dietary-preferences">
+                    <h2>Dietary Preferences</h2>
+                    <div class="preference-toggles">
+                        <label class="toggle">
+                            <input type="checkbox" id="vegetarian">
+                            <span>Vegetarian</span>
+                        </label>
+                        <label class="toggle">
+                            <input type="checkbox" id="vegan">
+                            <span>Vegan</span>
+                        </label>
+                        <label class="toggle">
+                            <input type="checkbox" id="glutenFree">
+                            <span>Gluten-Free</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button id="findRecipes" class="find-recipes-btn">Find Perfect Recipes</button>
+            </div>
+        </div>
+    </main>
+
+   <!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>About Us</h4>
+            <p>Dinner Decider empowers you to create delicious meals from what's already in your kitchen, reducing food waste while simplifying your meal planning experience.</p>
+        </div>
+        <div class="footer-section">
+            <h4>Contact</h4>
+            <p>Email: support@dinnerdecider.com</p>
+            <p>Phone: +20 xxxxxxxxxx</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 Dinner Decider Assistant. All rights reserved.</p>
+    </div>
+</footer>
+
+    <script src="ingredients.js"></script>
+</body>
+</html>
